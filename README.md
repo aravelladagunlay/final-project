@@ -24,15 +24,6 @@ lokasyon sa insidente ug ang kasamtangang panahon didto.
 - Git ug GitHub para sa version control
 
 
-## How to Run
-1. I-clone ang repo:
-   git clone https://github.com/aravelladagunlay/final-project.git  
-2. Abri ang folder: 
-   cd final-project 
-3. I-double click ang `index.html` aron ma-open sa browser.
-4. Kinahanglan ug internet para mo-load ang mapa.
-5. Para sa weather, butangi ang imong OpenWeather API key sa API key field, dayon i-click ang "Get weather".
-
 
 ## Team Members
 - Aravella Dagunlay
